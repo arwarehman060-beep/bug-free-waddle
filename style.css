@@ -1,0 +1,246 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #10131c;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+.header {
+    background: #191e2b;
+    padding: 25px 15px;
+    text-align: center;
+    border-bottom: 2px solid #d4af37;
+}
+
+.header h2 {
+    color: #d4af37;
+    font-size: 23px;
+}
+
+.header p {
+    color: #bbbbbb;
+}
+
+.sidebar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px;
+    background: #191e2b;
+}
+
+.sidebar a {
+    color: #d4af37;
+    text-decoration: none;
+    padding: 9px 12px;
+    border: 1px solid #d4af37;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+.sidebar a:hover {
+    background: #d4af37;
+    color: #10131c;
+}
+
+.container {
+    width: 92%;
+    max-width: 1000px;
+    margin: 25px auto;
+}
+
+section {
+    background: #191e2b;
+    padding: 20px;
+    margin-bottom: 22px;
+    border-radius: 12px;
+    border: 1px solid #343b4c;
+}
+
+section h2 {
+    color: #d4af37;
+    margin-bottom: 18px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    background: #252c3b;
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 4px solid #d4af37;
+}
+
+.card h3 {
+    color: #bbbbbb;
+    font-size: 15px;
+}
+
+.card p {
+    color: #d4af37;
+    font-size: 23px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    color: #d4af37;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    background: #252c3b;
+    border: 1px solid #555d70;
+    border-radius: 6px;
+    color: white;
+    font-size: 15px;
+}
+
+button {
+    padding: 12px;
+    background: #d4af37;
+    color: #10131c;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+button:hover {
+    background: #f0ce59;
+}
+
+#transactionList {
+    color: #cccccc;
+    overflow-wrap: anywhere;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #bbbbbb;
+    background: #191e2b;
+    border-top: 1px solid #d4af37;
+}
+
+@media (max-width: 480px) {
+    .header h2 {
+        font-size: 20px;
+    }
+
+    .container {
+        width: 94%;
+    }
+
+    section {
+        padding: 15px;
+    }
+}
+
+/* Reports Section */
+.reports-section {
+    margin-top: 30px;
+    padding: 20px;
+    background: #111827;
+    border: 1px solid #d4af37;
+    border-radius: 12px;
+    color: white;
+}
+
+.reports-section h2 {
+    color: #d4af37;
+    margin-bottom: 20px;
+}
+
+.report-card {
+    background: #1f2937;
+    padding: 18px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border-left: 4px solid #d4af37;
+}
+
+.report-card h3 {
+    color: #d4af37;
+    margin-bottom: 12px;
+}
+
+.report-card p {
+    margin: 10px 0;
+    color: white;
+}
+
+.reports-section button {
+    background: #d4af37;
+    color: #111827;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+}
+/* Professional Final Touch */
+
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+    scroll-margin-top: 25px;
+}
+
+button {
+    transition: 0.3s ease;
+}
+
+button:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+
+.report-card,
+.card,
+.summary-card {
+    transition: 0.3s ease;
+}
+
+.report-card:hover,
+.card:hover,
+.summary-card:hover {
+    border-color: #d4af37;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid #d4af37;
+    outline-offset: 2px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #d4af37;
+}
